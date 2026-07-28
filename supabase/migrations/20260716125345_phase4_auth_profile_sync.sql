@@ -1,0 +1,3 @@
+-- Phase 4 uses Supabase Auth's managed auth.users table and the Phase 3
+-- on_auth_user_created trigger to create public.profiles rows. No additional
+-- public schema changes are required for email authentication.
